@@ -1,0 +1,36 @@
+<svg viewBox="0 0 490 266" xmlns="http://www.w3.org/2000/svg">
+  <rect width="490" height="266" fill="#0d1117" rx="10"/>
+  <rect x="0" y="0" width="490" height="34" fill="#161b22" rx="10"/>
+  <rect x="0" y="17" width="490" height="17" fill="#161b22"/>
+  <circle cx="18" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="36" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="54" cy="17" r="6" fill="#27c93f"/>
+  <text x="245.0" y="22" font-family="ui-monospace, Menlo, Consolas, monospace"
+        font-size="12" fill="#e6edf3" text-anchor="middle">avi@github ~ $ ./latest-blog.sh</text>
+  <rect x="1" y="1" width="488" height="264" fill="none" stroke="#30363d" rx="10"/>
+  
+    <text x="24" y="60" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="15" font-weight="600" fill="#e6edf3" opacity="0">How I Built an Animated GitHub Profile
+      <animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.35s" fill="freeze"/>
+    </text>
+    <text x="24" y="82" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="15" font-weight="600" fill="#e6edf3" opacity="0">README
+      <animate attributeName="opacity" from="0" to="1" begin="0.12s" dur="0.35s" fill="freeze"/>
+    </text>
+    <text x="24" y="115.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="12" font-weight="400" fill="#9fb0c3" opacity="0">A monochrome ASCII portrait, a neofetch info
+      <animate attributeName="opacity" from="0" to="1" begin="0.36s" dur="0.35s" fill="freeze"/>
+    </text>
+    <text x="24" y="137.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="12" font-weight="400" fill="#9fb0c3" opacity="0">card, and a live contribution heatmap -- all
+      <animate attributeName="opacity" from="0" to="1" begin="0.48s" dur="0.35s" fill="freeze"/>
+    </text>
+    <text x="24" y="159.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="12" font-weight="400" fill="#9fb0c3" opacity="0">pure SVG, no JS, no tokens.
+      <animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.35s" fill="freeze"/>
+    </text>
+    <text x="24" y="192.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="12" font-weight="400" fill="#39d353" opacity="0">https://avivashishta.com
+      <animate attributeName="opacity" from="0" to="1" begin="0.84s" dur="0.35s" fill="freeze"/>
+    </text>
+</svg>

@@ -1,0 +1,66 @@
+<svg viewBox="0 0 490 252" xmlns="http://www.w3.org/2000/svg">
+  <rect width="490" height="252" fill="#0d1117" rx="10"/>
+  <rect x="0" y="0" width="490" height="34" fill="#161b22" rx="10"/>
+  <rect x="0" y="17" width="490" height="17" fill="#161b22"/>
+  <circle cx="18" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="36" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="54" cy="17" r="6" fill="#27c93f"/>
+  <text x="245.0" y="22" font-family="ui-monospace, Menlo, Consolas, monospace"
+        font-size="12" fill="#e6edf3" text-anchor="middle">lowkey@github ~ $ neofetch</text>
+  <rect x="1" y="1" width="488" height="250" fill="none" stroke="#30363d" rx="10"/>
+  
+    <g opacity="0" transform="translate(-8,0)">
+      <animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.35s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate"
+                         from="-8 0" to="0 0" begin="0.00s" dur="0.35s" fill="freeze"/>
+      <text x="24" y="70" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" font-weight="600" fill="#39d353">OS:</text>
+      <text x="130" y="70" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" fill="#9fb0c3">Human.exe</text>
+    </g>
+    <g opacity="0" transform="translate(-8,0)">
+      <animate attributeName="opacity" from="0" to="1" begin="0.12s" dur="0.35s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate"
+                         from="-8 0" to="0 0" begin="0.12s" dur="0.35s" fill="freeze"/>
+      <text x="24" y="98" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" font-weight="600" fill="#39d353">Now:</text>
+      <text x="130" y="98" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" fill="#9fb0c3">Building things that ship</text>
+    </g>
+    <g opacity="0" transform="translate(-8,0)">
+      <animate attributeName="opacity" from="0" to="1" begin="0.24s" dur="0.35s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate"
+                         from="-8 0" to="0 0" begin="0.24s" dur="0.35s" fill="freeze"/>
+      <text x="24" y="126" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" font-weight="600" fill="#39d353">Prev:</text>
+      <text x="130" y="126" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" fill="#9fb0c3">Add your previous role here</text>
+    </g>
+    <g opacity="0" transform="translate(-8,0)">
+      <animate attributeName="opacity" from="0" to="1" begin="0.36s" dur="0.35s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate"
+                         from="-8 0" to="0 0" begin="0.36s" dur="0.35s" fill="freeze"/>
+      <text x="24" y="154" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" font-weight="600" fill="#39d353">Stack:</text>
+      <text x="130" y="154" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" fill="#9fb0c3">See tech stack panel -&gt;</text>
+    </g>
+    <g opacity="0" transform="translate(-8,0)">
+      <animate attributeName="opacity" from="0" to="1" begin="0.48s" dur="0.35s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate"
+                         from="-8 0" to="0 0" begin="0.48s" dur="0.35s" fill="freeze"/>
+      <text x="24" y="182" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" font-weight="600" fill="#39d353">Highlights:</text>
+      <text x="130" y="182" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" fill="#9fb0c3">Add a standout project or achievement</text>
+    </g>
+    <g opacity="0" transform="translate(-8,0)">
+      <animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.35s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate"
+                         from="-8 0" to="0 0" begin="0.60s" dur="0.35s" fill="freeze"/>
+      <text x="24" y="210" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" font-weight="600" fill="#39d353">Fun fact:</text>
+      <text x="130" y="210" font-family="ui-monospace, Menlo, Consolas, monospace"
+            font-size="13" fill="#9fb0c3">Add something personal here</text>
+    </g>
+</svg>
