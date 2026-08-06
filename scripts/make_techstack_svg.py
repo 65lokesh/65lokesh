@@ -100,7 +100,7 @@ def build_svg(out_path: str):
   <circle cx="40" cy="{TITLE_H/2}" r="6" fill="#ffbd2e"/>
   <circle cx="60" cy="{TITLE_H/2}" r="6" fill="#27c93f"/>
   <text x="{width/2}" y="{TITLE_H/2 + 5}" font-family="ui-monospace, Menlo, Consolas, monospace"
-        font-size="13" fill="{TITLE}" text-anchor="middle">avi@github ~ $ ./techstack.sh</text>
+        font-size="13" fill="{TITLE}" text-anchor="middle">Lowkey@github ~ $ ./techstack.sh</text>
   {"".join(chips)}
 </svg>'''
 
