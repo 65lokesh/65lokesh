@@ -6,7 +6,7 @@
   <circle cx="36" cy="17" r="6" fill="#ffbd2e"/>
   <circle cx="54" cy="17" r="6" fill="#27c93f"/>
   <text x="245.0" y="22" font-family="ui-monospace, Menlo, Consolas, monospace"
-        font-size="12" fill="#e6edf3" text-anchor="middle">avi@github ~ $ ./latest-blog.sh</text>
+        font-size="12" fill="#e6edf3" text-anchor="middle">Lowkey@github ~ $ ./latest-blog.sh</text>
   <rect x="1" y="1" width="488" height="264" fill="none" stroke="#30363d" rx="10"/>
   
     <text x="24" y="60" font-family="ui-monospace, Menlo, Consolas, monospace"
