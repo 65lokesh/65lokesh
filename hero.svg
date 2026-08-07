@@ -8,7 +8,7 @@
   <circle cx="60" cy="17.0" r="6" fill="#27c93f"/>
   <text x="225.2" y="22.0" font-family="ui-monospace, Menlo, Consolas, monospace"
         font-size="13" fill="#7d8590" text-anchor="middle">loki@github: ~$ ./portrait.sh</text>
-    <clipPath id="pclip0">
+    <clipPath id="clip_0_0">
       <rect x="14" y="48.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.000s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -16,8 +16,8 @@
     </clipPath>
     <text x="14" y="56.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip0)">                                                                                        </text>
-    <clipPath id="pclip1">
+          clip-path="url(#clip_0_0)">                                                                                        </text>
+    <clipPath id="clip_0_1">
       <rect x="14" y="56.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.045s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -25,8 +25,8 @@
     </clipPath>
     <text x="14" y="64.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip1)">                                                                                        </text>
-    <clipPath id="pclip2">
+          clip-path="url(#clip_0_1)">                                                                                        </text>
+    <clipPath id="clip_0_2">
       <rect x="14" y="64.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.090s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -34,8 +34,8 @@
     </clipPath>
     <text x="14" y="72.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip2)">                                                                                        </text>
-    <clipPath id="pclip3">
+          clip-path="url(#clip_0_2)">                                                                                        </text>
+    <clipPath id="clip_0_3">
       <rect x="14" y="72.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.135s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -43,8 +43,8 @@
     </clipPath>
     <text x="14" y="80.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip3)">                                                                                        </text>
-    <clipPath id="pclip4">
+          clip-path="url(#clip_0_3)">                                                                                        </text>
+    <clipPath id="clip_0_4">
       <rect x="14" y="80.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.180s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -52,8 +52,8 @@
     </clipPath>
     <text x="14" y="88.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip4)">                                                                                        </text>
-    <clipPath id="pclip5">
+          clip-path="url(#clip_0_4)">                                                                                        </text>
+    <clipPath id="clip_0_5">
       <rect x="14" y="88.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.225s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -61,8 +61,8 @@
     </clipPath>
     <text x="14" y="96.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip5)">                                                                                        </text>
-    <clipPath id="pclip6">
+          clip-path="url(#clip_0_5)">                                                                                        </text>
+    <clipPath id="clip_0_6">
       <rect x="14" y="96.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.270s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -70,8 +70,8 @@
     </clipPath>
     <text x="14" y="104.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip6)">                                                                                        </text>
-    <clipPath id="pclip7">
+          clip-path="url(#clip_0_6)">                                                                                        </text>
+    <clipPath id="clip_0_7">
       <rect x="14" y="104.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.315s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -79,8 +79,8 @@
     </clipPath>
     <text x="14" y="112.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip7)">                                                                                        </text>
-    <clipPath id="pclip8">
+          clip-path="url(#clip_0_7)">                                                                                        </text>
+    <clipPath id="clip_0_8">
       <rect x="14" y="112.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.360s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -88,8 +88,8 @@
     </clipPath>
     <text x="14" y="120.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip8)">                                                                                        </text>
-    <clipPath id="pclip9">
+          clip-path="url(#clip_0_8)">                                                                                        </text>
+    <clipPath id="clip_0_9">
       <rect x="14" y="120.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.405s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -97,8 +97,8 @@
     </clipPath>
     <text x="14" y="128.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip9)">                                                                                        </text>
-    <clipPath id="pclip10">
+          clip-path="url(#clip_0_9)">                                                                                        </text>
+    <clipPath id="clip_0_10">
       <rect x="14" y="128.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.450s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -106,8 +106,8 @@
     </clipPath>
     <text x="14" y="136.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip10)">                                                                                        </text>
-    <clipPath id="pclip11">
+          clip-path="url(#clip_0_10)">                                                                                        </text>
+    <clipPath id="clip_0_11">
       <rect x="14" y="136.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.495s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -115,8 +115,8 @@
     </clipPath>
     <text x="14" y="144.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip11)">                                                                                        </text>
-    <clipPath id="pclip12">
+          clip-path="url(#clip_0_11)">                                                                                        </text>
+    <clipPath id="clip_0_12">
       <rect x="14" y="144.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.540s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -124,8 +124,8 @@
     </clipPath>
     <text x="14" y="152.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip12)">                                                                                        </text>
-    <clipPath id="pclip13">
+          clip-path="url(#clip_0_12)">                                                                                        </text>
+    <clipPath id="clip_0_13">
       <rect x="14" y="152.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.585s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -133,8 +133,8 @@
     </clipPath>
     <text x="14" y="160.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip13)">                                                                                        </text>
-    <clipPath id="pclip14">
+          clip-path="url(#clip_0_13)">                                                                                        </text>
+    <clipPath id="clip_0_14">
       <rect x="14" y="160.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.630s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -142,8 +142,8 @@
     </clipPath>
     <text x="14" y="168.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip14)">                                                                                        </text>
-    <clipPath id="pclip15">
+          clip-path="url(#clip_0_14)">                                                                                        </text>
+    <clipPath id="clip_0_15">
       <rect x="14" y="168.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.675s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -151,8 +151,8 @@
     </clipPath>
     <text x="14" y="176.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip15)">                                                                                        </text>
-    <clipPath id="pclip16">
+          clip-path="url(#clip_0_15)">                                                                                        </text>
+    <clipPath id="clip_0_16">
       <rect x="14" y="176.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.720s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -160,8 +160,8 @@
     </clipPath>
     <text x="14" y="184.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip16)">                                                                                        </text>
-    <clipPath id="pclip17">
+          clip-path="url(#clip_0_16)">                                                                                        </text>
+    <clipPath id="clip_0_17">
       <rect x="14" y="184.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.765s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -169,8 +169,8 @@
     </clipPath>
     <text x="14" y="192.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip17)">                                   `:--::.                                              </text>
-    <clipPath id="pclip18">
+          clip-path="url(#clip_0_17)">                                   `:--::.                                              </text>
+    <clipPath id="clip_0_18">
       <rect x="14" y="192.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.810s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -178,8 +178,8 @@
     </clipPath>
     <text x="14" y="200.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip18)">                                `=s%@@@%%#s*-                                           </text>
-    <clipPath id="pclip19">
+          clip-path="url(#clip_0_18)">                                `=s%@@@%%#s*-                                           </text>
+    <clipPath id="clip_0_19">
       <rect x="14" y="200.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.855s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -187,8 +187,8 @@
     </clipPath>
     <text x="14" y="208.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip19)">                               +%@@%%#sccsss##`                                         </text>
-    <clipPath id="pclip20">
+          clip-path="url(#clip_0_19)">                               +%@@%%#sccsss##`                                         </text>
+    <clipPath id="clip_0_20">
       <rect x="14" y="208.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.900s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -196,8 +196,8 @@
     </clipPath>
     <text x="14" y="216.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip20)">                              -###s*=:``:--=*#s.                                        </text>
-    <clipPath id="pclip21">
+          clip-path="url(#clip_0_20)">                              -###s*=:``:--=*#s.                                        </text>
+    <clipPath id="clip_0_21">
       <rect x="14" y="216.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.945s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -205,8 +205,8 @@
     </clipPath>
     <text x="14" y="224.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip21)">                              `cs+-:`....:==+*s-.                                       </text>
-    <clipPath id="pclip22">
+          clip-path="url(#clip_0_21)">                              `cs+-:`....:==+*s-.                                       </text>
+    <clipPath id="clip_0_22">
       <rect x="14" y="224.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="0.990s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -214,8 +214,8 @@
     </clipPath>
     <text x="14" y="232.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip22)">                               :sc+===-``-::::-`:                                       </text>
-    <clipPath id="pclip23">
+          clip-path="url(#clip_0_22)">                               :sc+===-``-::::-`:                                       </text>
+    <clipPath id="clip_0_23">
       <rect x="14" y="232.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.035s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -223,8 +223,8 @@
     </clipPath>
     <text x="14" y="240.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip23)">                                -=+-:``-``:. .--`                                       </text>
-    <clipPath id="pclip24">
+          clip-path="url(#clip_0_23)">                                -=+-:``-``:. .--`                                       </text>
+    <clipPath id="clip_0_24">
       <rect x="14" y="240.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.080s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -232,8 +232,8 @@
     </clipPath>
     <text x="14" y="248.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip24)">                                .`-=:. `-`:-::=-                                        </text>
-    <clipPath id="pclip25">
+          clip-path="url(#clip_0_24)">                                .`-=:. `-`:-::=-                                        </text>
+    <clipPath id="clip_0_25">
       <rect x="14" y="248.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.125s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -241,8 +241,8 @@
     </clipPath>
     <text x="14" y="256.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip25)">                                  .`=+=-=-:::-+:                                        </text>
-    <clipPath id="pclip26">
+          clip-path="url(#clip_0_25)">                                  .`=+=-=-:::-+:                                        </text>
+    <clipPath id="clip_0_26">
       <rect x="14" y="256.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.170s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -250,8 +250,8 @@
     </clipPath>
     <text x="14" y="264.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip26)">                                    .**+=-``-=-=:--:`.                                  </text>
-    <clipPath id="pclip27">
+          clip-path="url(#clip_0_26)">                                    .**+=-``-=-=:--:`.                                  </text>
+    <clipPath id="clip_0_27">
       <rect x="14" y="264.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.215s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -259,8 +259,8 @@
     </clipPath>
     <text x="14" y="272.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip27)">                                 `-+*+-:::``::::=s###ssc*+=:`                           </text>
-    <clipPath id="pclip28">
+          clip-path="url(#clip_0_27)">                                 `-+*+-:::``::::=s###ssc*+=:`                           </text>
+    <clipPath id="clip_0_28">
       <rect x="14" y="272.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.260s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -268,8 +268,8 @@
     </clipPath>
     <text x="14" y="280.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip28)">                            .:=*s##ssc+:......`=cs###ss%##%#%s*-.                       </text>
-    <clipPath id="pclip29">
+          clip-path="url(#clip_0_28)">                            .:=*s##ssc+:......`=cs###ss%##%#%s*-.                       </text>
+    <clipPath id="clip_0_29">
       <rect x="14" y="280.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.305s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -277,8 +277,8 @@
     </clipPath>
     <text x="14" y="288.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip29)">                         .-cs##s#ssscsss*+-:-+cssscssscc#ccssscs*-                      </text>
-    <clipPath id="pclip30">
+          clip-path="url(#clip_0_29)">                         .-cs##s#ssscsss*+-:-+cssscssscc#ccssscs*-                      </text>
+    <clipPath id="clip_0_30">
       <rect x="14" y="288.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.350s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -286,8 +286,8 @@
     </clipPath>
     <text x="14" y="296.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip30)">                        =sssc*cc*sccc*css####sccc***cc**cc+csc*c*c+.                    </text>
-    <clipPath id="pclip31">
+          clip-path="url(#clip_0_30)">                        =sssc*cc*sccc*css####sccc***cc**cc+csc*c*c+.                    </text>
+    <clipPath id="clip_0_31">
       <rect x="14" y="296.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.395s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -295,8 +295,8 @@
     </clipPath>
     <text x="14" y="304.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip31)">                      .*sc*++=++=+c***++++++++*c*+++==++++++*cc**+*+.                   </text>
-    <clipPath id="pclip32">
+          clip-path="url(#clip_0_31)">                      .*sc*++=++=+c***++++++++*c*+++==++++++*cc**+*+.                   </text>
+    <clipPath id="clip_0_32">
       <rect x="14" y="304.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.440s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -304,8 +304,8 @@
     </clipPath>
     <text x="14" y="312.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip32)">                     .*cc*+=---===+=+++===+=+++++======+=++++**+*+*c*`                  </text>
-    <clipPath id="pclip33">
+          clip-path="url(#clip_0_32)">                     .*cc*+=---===+=+++===+=+++++======+=++++**+*+*c*`                  </text>
+    <clipPath id="clip_0_33">
       <rect x="14" y="312.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.485s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -313,8 +313,8 @@
     </clipPath>
     <text x="14" y="320.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip33)">                     `c*+**++==+++==---=========+++===+=+++**+**+*cccc:                 </text>
-    <clipPath id="pclip34">
+          clip-path="url(#clip_0_33)">                     `c*+**++==+++==---=========+++===+=+++**+**+*cccc:                 </text>
+    <clipPath id="clip_0_34">
       <rect x="14" y="320.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.530s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -322,8 +322,8 @@
     </clipPath>
     <text x="14" y="328.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip34)">                     .cc*******+*s*=============***++++++++******csssss-                </text>
-    <clipPath id="pclip35">
+          clip-path="url(#clip_0_34)">                     .cc*******+*s*=============***++++++++******csssss-                </text>
+    <clipPath id="clip_0_35">
       <rect x="14" y="328.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.575s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -331,8 +331,8 @@
     </clipPath>
     <text x="14" y="336.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip35)">                     .+**cc*+*sc*ss*****+===+++=*c***+++***ccccccsscsss#=               </text>
-    <clipPath id="pclip36">
+          clip-path="url(#clip_0_35)">                     .+**cc*+*sc*ss*****+===+++=*c***+++***ccccccsscsss#=               </text>
+    <clipPath id="clip_0_36">
       <rect x="14" y="336.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.620s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -340,8 +340,8 @@
     </clipPath>
     <text x="14" y="344.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip36)">                      *cc***c*+*cs#sssc*+++++++++********cs#ccccsscccs###+              </text>
-    <clipPath id="pclip37">
+          clip-path="url(#clip_0_36)">                      *cc***c*+*cs#sssc*+++++++++********cs#ccccsscccs###+              </text>
+    <clipPath id="clip_0_37">
       <rect x="14" y="344.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.665s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -349,8 +349,8 @@
     </clipPath>
     <text x="14" y="352.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip37)">                     .c*cc******+#%#sscc****cccc****ccsss*=*sssssssccc*=-`              </text>
-    <clipPath id="pclip38">
+          clip-path="url(#clip_0_37)">                     .c*cc******+#%#sscc****cccc****ccsss*=*sssssssccc*=-`              </text>
+    <clipPath id="clip_0_38">
       <rect x="14" y="352.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.710s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -358,8 +358,8 @@
     </clipPath>
     <text x="14" y="360.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip38)">                     .cc**c**ccc*c***ccsccccccssssss####+:``csc*+--:-=                  </text>
-    <clipPath id="pclip39">
+          clip-path="url(#clip_0_38)">                     .cc**c**ccc*c***ccsccccccssssss####+:``csc*+--:-=                  </text>
+    <clipPath id="clip_0_39">
       <rect x="14" y="360.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.755s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -367,8 +367,8 @@
     </clipPath>
     <text x="14" y="368.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip39)">                      cccc*ccccsc=:--:```:::--==+++++++=---::::``.`:-+.                 </text>
-    <clipPath id="pclip40">
+          clip-path="url(#clip_0_39)">                      cccc*ccccsc=:--:```:::--==+++++++=---::::``.`:-+.                 </text>
+    <clipPath id="clip_0_40">
       <rect x="14" y="368.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.800s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -376,8 +376,8 @@
     </clipPath>
     <text x="14" y="376.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip40)">                      ssssscsssss=::`            .........    ...``:-+`                 </text>
-    <clipPath id="pclip41">
+          clip-path="url(#clip_0_40)">                      ssssscsssss=::`            .........    ...``:-+`                 </text>
+    <clipPath id="clip_0_41">
       <rect x="14" y="376.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.845s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -385,8 +385,8 @@
     </clipPath>
     <text x="14" y="384.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip41)">                     :##sssscccc*=-:::::::::``````..............```:-*`                 </text>
-    <clipPath id="pclip42">
+          clip-path="url(#clip_0_41)">                     :##sssscccc*=-:::::::::``````..............```:-*`                 </text>
+    <clipPath id="clip_0_42">
       <rect x="14" y="384.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.890s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -394,8 +394,8 @@
     </clipPath>
     <text x="14" y="392.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip42)">                      :+*+=-:`....``::-----------==------------====+++                  </text>
-    <clipPath id="pclip43">
+          clip-path="url(#clip_0_42)">                      :+*+=-:`....``::-----------==------------====+++                  </text>
+    <clipPath id="clip_0_43">
       <rect x="14" y="392.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.935s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -403,8 +403,8 @@
     </clipPath>
     <text x="14" y="400.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip43)">                       .=-:```````..`````::--=++**ccscccccccsssc++++=:.                 </text>
-    <clipPath id="pclip44">
+          clip-path="url(#clip_0_43)">                       .=-:```````..`````::--=++**ccscccccccsssc++++=:.                 </text>
+    <clipPath id="clip_0_44">
       <rect x="14" y="400.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="1.980s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -412,8 +412,8 @@
     </clipPath>
     <text x="14" y="408.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip44)">                        `+-`...``::---=++*ccsss############%%###*+==----`               </text>
-    <clipPath id="pclip45">
+          clip-path="url(#clip_0_44)">                        `+-`...``::---=++*ccsss############%%###*+==----`               </text>
+    <clipPath id="clip_0_45">
       <rect x="14" y="408.0" width="0" height="10.0">
         <animate attributeName="width" from="0" to="422.4"
                  begin="2.025s" dur="0.500s" fill="freeze" calcMode="linear"/>
@@ -421,7 +421,7 @@
     </clipPath>
     <text x="14" y="416.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="8.0" fill="#c9d1d9" xml:space="preserve"
-          clip-path="url(#pclip45)">                         -+=-:-=++*css#######%###ss########%%%###c*=::::.               </text><line x1="0" y1="430.0" x2="450.4" y2="430.0" stroke="#30363d"/>
+          clip-path="url(#clip_0_45)">                         -+=-:-=++*css#######%###ss########%%%###c*=::::.               </text><line x1="0" y1="430.0" x2="450.4" y2="430.0" stroke="#30363d"/>
     <text x="14" y="452.0" font-family="ui-monospace, Menlo, Consolas, monospace"
           font-size="13" fill="#7d8590">loki@github:~$ whoami <tspan fill="#e6edf3" font-weight="600">LOKI</tspan></text>
     <rect x="224.6" y="436.0" width="7" height="14" fill="#e6edf3">
@@ -434,173 +434,424 @@
   <circle cx="518.4" cy="17.0" r="6" fill="#ffbd2e"/>
   <circle cx="538.4" cy="17.0" r="6" fill="#27c93f"/>
   <text x="703.5999999999999" y="22.0" font-family="ui-monospace, Menlo, Consolas, monospace"
-        font-size="13" fill="#7d8590" text-anchor="middle">loki@github: ~$ ./wordmark.sh --3d</text>
-    <rect x="525.6" y="184.0" width="12" height="12" rx="2.5" fill="#39d353" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="530.6" y="198.0" width="12" height="12" rx="2.5" fill="#34c14c" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="535.6" y="212.0" width="12" height="12" rx="2.5" fill="#2faf45" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.30s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="540.6" y="226.0" width="12" height="12" rx="2.5" fill="#2a9e3e" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="545.6" y="240.0" width="12" height="12" rx="2.5" fill="#268c37" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="550.6" y="254.0" width="12" height="12" rx="2.5" fill="#217b30" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="555.6" y="268.0" width="12" height="12" rx="2.5" fill="#1c6929" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="569.6" y="268.0" width="12" height="12" rx="2.5" fill="#1c6929" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.93s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="583.6" y="268.0" width="12" height="12" rx="2.5" fill="#1c6929" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.96s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="597.6" y="268.0" width="12" height="12" rx="2.5" fill="#1c6929" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.99s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="611.6" y="268.0" width="12" height="12" rx="2.5" fill="#1c6929" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.02s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="625.6" y="184.0" width="12" height="12" rx="2.5" fill="#58a6ff" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.18s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="639.6" y="184.0" width="12" height="12" rx="2.5" fill="#58a6ff" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.21s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="653.6" y="184.0" width="12" height="12" rx="2.5" fill="#58a6ff" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.24s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="616.6" y="198.0" width="12" height="12" rx="2.5" fill="#5098e9" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.30s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="672.6" y="198.0" width="12" height="12" rx="2.5" fill="#5098e9" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.42s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="621.6" y="212.0" width="12" height="12" rx="2.5" fill="#498ad4" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="677.6" y="212.0" width="12" height="12" rx="2.5" fill="#498ad4" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.57s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="626.6" y="226.0" width="12" height="12" rx="2.5" fill="#427cbf" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="682.6" y="226.0" width="12" height="12" rx="2.5" fill="#427cbf" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.72s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="631.6" y="240.0" width="12" height="12" rx="2.5" fill="#3a6eaa" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="687.6" y="240.0" width="12" height="12" rx="2.5" fill="#3a6eaa" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.87s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="636.6" y="254.0" width="12" height="12" rx="2.5" fill="#336094" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="692.6" y="254.0" width="12" height="12" rx="2.5" fill="#336094" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.02s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="655.6" y="268.0" width="12" height="12" rx="2.5" fill="#2c537f" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.08s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="669.6" y="268.0" width="12" height="12" rx="2.5" fill="#2c537f" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.11s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="683.6" y="268.0" width="12" height="12" rx="2.5" fill="#2c537f" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.14s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="697.6" y="184.0" width="12" height="12" rx="2.5" fill="#d29922" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.30s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="753.6" y="184.0" width="12" height="12" rx="2.5" fill="#d29922" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.42s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="702.6" y="198.0" width="12" height="12" rx="2.5" fill="#c08c1f" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="744.6" y="198.0" width="12" height="12" rx="2.5" fill="#c08c1f" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.54s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="707.6" y="212.0" width="12" height="12" rx="2.5" fill="#af7f1c" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="735.6" y="212.0" width="12" height="12" rx="2.5" fill="#af7f1c" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.66s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="712.6" y="226.0" width="12" height="12" rx="2.5" fill="#9d7219" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="726.6" y="226.0" width="12" height="12" rx="2.5" fill="#9d7219" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.78s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="717.6" y="240.0" width="12" height="12" rx="2.5" fill="#8c6616" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="745.6" y="240.0" width="12" height="12" rx="2.5" fill="#8c6616" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.96s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="722.6" y="254.0" width="12" height="12" rx="2.5" fill="#7a5913" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.05s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="764.6" y="254.0" width="12" height="12" rx="2.5" fill="#7a5913" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.14s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="727.6" y="268.0" width="12" height="12" rx="2.5" fill="#694c11" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.20s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="783.6" y="268.0" width="12" height="12" rx="2.5" fill="#694c11" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.32s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="783.6" y="184.0" width="12" height="12" rx="2.5" fill="#f778ba" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="797.6" y="184.0" width="12" height="12" rx="2.5" fill="#f778ba" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.48s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="811.6" y="184.0" width="12" height="12" rx="2.5" fill="#f778ba" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.51s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="825.6" y="184.0" width="12" height="12" rx="2.5" fill="#f778ba" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.54s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="839.6" y="184.0" width="12" height="12" rx="2.5" fill="#f778ba" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.57s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="816.6" y="198.0" width="12" height="12" rx="2.5" fill="#e26eaa" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.66s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="821.6" y="212.0" width="12" height="12" rx="2.5" fill="#cd649b" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.81s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="826.6" y="226.0" width="12" height="12" rx="2.5" fill="#b95a8b" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.96s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="831.6" y="240.0" width="12" height="12" rx="2.5" fill="#a4507c" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.11s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="836.6" y="254.0" width="12" height="12" rx="2.5" fill="#90456c" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.26s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="813.6" y="268.0" width="12" height="12" rx="2.5" fill="#7b3c5d" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.35s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="827.6" y="268.0" width="12" height="12" rx="2.5" fill="#7b3c5d" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.38s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="841.6" y="268.0" width="12" height="12" rx="2.5" fill="#7b3c5d" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.41s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="855.6" y="268.0" width="12" height="12" rx="2.5" fill="#7b3c5d" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.44s" dur="0.3s" fill="freeze"/>
-    </rect>
-    <rect x="869.6" y="268.0" width="12" height="12" rx="2.5" fill="#7b3c5d" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="1.47s" dur="0.3s" fill="freeze"/>
+        font-size="13" fill="#7d8590" text-anchor="middle">loki@github: ~$ ./launch.sh</text>
+    <clipPath id="clip_478_0">
+      <rect x="492.4" y="48.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.000s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="56.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_0)">                                                                                        </text>
+    <clipPath id="clip_478_1">
+      <rect x="492.4" y="56.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.045s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="64.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_1)">                                                                                        </text>
+    <clipPath id="clip_478_2">
+      <rect x="492.4" y="64.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.090s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="72.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_2)">                                           ::                                           </text>
+    <clipPath id="clip_478_3">
+      <rect x="492.4" y="72.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.135s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="80.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_3)">                                           cs                                           </text>
+    <clipPath id="clip_478_4">
+      <rect x="492.4" y="80.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.180s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="88.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_4)">                                          :%%-                                          </text>
+    <clipPath id="clip_478_5">
+      <rect x="492.4" y="88.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.225s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="96.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_5)">                                          s%%s                                          </text>
+    <clipPath id="clip_478_6">
+      <rect x="492.4" y="96.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.270s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="104.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_6)">                                         -%##%=                                         </text>
+    <clipPath id="clip_478_7">
+      <rect x="492.4" y="104.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.315s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="112.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_7)">                                         s%####.                                        </text>
+    <clipPath id="clip_478_8">
+      <rect x="492.4" y="112.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.360s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="120.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_8)">                                        =%####%+                                        </text>
+    <clipPath id="clip_478_9">
+      <rect x="492.4" y="120.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.405s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="128.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_9)">                                       .########`                                       </text>
+    <clipPath id="clip_478_10">
+      <rect x="492.4" y="128.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.450s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="136.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_10)">                                       +%######%*                                       </text>
+    <clipPath id="clip_478_11">
+      <rect x="492.4" y="136.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.495s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="144.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_11)">                                      `#########%:                                      </text>
+    <clipPath id="clip_478_12">
+      <rect x="492.4" y="144.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.540s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="152.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_12)">                                      *%########%c                                      </text>
+    <clipPath id="clip_478_13">
+      <rect x="492.4" y="152.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.585s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="160.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_13)">                                     :###########%:                                     </text>
+    <clipPath id="clip_478_14">
+      <rect x="492.4" y="160.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.630s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="168.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_14)">                                     c%##########%s                                     </text>
+    <clipPath id="clip_478_15">
+      <rect x="492.4" y="168.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.675s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="176.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_15)">                                    -%############%-                                    </text>
+    <clipPath id="clip_478_16">
+      <rect x="492.4" y="176.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.720s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="184.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_16)">                                    s%############%s.                                   </text>
+    <clipPath id="clip_478_17">
+      <rect x="492.4" y="184.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.765s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="192.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_17)">                                   .###############%`                                   </text>
+    <clipPath id="clip_478_18">
+      <rect x="492.4" y="192.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.810s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="200.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_18)">                                   .################`                                   </text>
+    <clipPath id="clip_478_19">
+      <rect x="492.4" y="200.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.855s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="208.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_19)">                                   .################`                                   </text>
+    <clipPath id="clip_478_20">
+      <rect x="492.4" y="208.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.900s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="216.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_20)">                                   .#####%#ss#%#####`                                   </text>
+    <clipPath id="clip_478_21">
+      <rect x="492.4" y="216.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.945s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="224.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_21)">                                   .####%c`  `*%####`                                   </text>
+    <clipPath id="clip_478_22">
+      <rect x="492.4" y="224.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="0.990s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="232.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_22)">                                   .#####.     s####`                                   </text>
+    <clipPath id="clip_478_23">
+      <rect x="492.4" y="232.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.035s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="240.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_23)">                                   .#####:    `#####`                                   </text>
+    <clipPath id="clip_478_24">
+      <rect x="492.4" y="240.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.080s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="248.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_24)">                                   .######*--+######`                                   </text>
+    <clipPath id="clip_478_25">
+      <rect x="492.4" y="248.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.125s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="256.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_25)">                                   .######%%%%######`                                   </text>
+    <clipPath id="clip_478_26">
+      <rect x="492.4" y="256.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.170s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="264.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_26)">                                   .################`                                   </text>
+    <clipPath id="clip_478_27">
+      <rect x="492.4" y="264.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.215s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="272.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_27)">                                   .################`                                   </text>
+    <clipPath id="clip_478_28">
+      <rect x="492.4" y="272.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.260s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="280.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_28)">                                   `###############%:                                   </text>
+    <clipPath id="clip_478_29">
+      <rect x="492.4" y="280.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.305s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="288.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_29)">                                  -##################-                                  </text>
+    <clipPath id="clip_478_30">
+      <rect x="492.4" y="288.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.350s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="296.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_30)">                                 +%%#################%*.                                </text>
+    <clipPath id="clip_478_31">
+      <rect x="492.4" y="296.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.395s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="304.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_31)">                               `s%####################%s:                               </text>
+    <clipPath id="clip_478_32">
+      <rect x="492.4" y="304.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.440s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="312.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_32)">                              =#%%%%%%%##########%%%%%%%#=                              </text>
+    <clipPath id="clip_478_33">
+      <rect x="492.4" y="312.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.485s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="320.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_33)">                            .*%%#s+-:::*cs#####cc::::+c#%%c.                            </text>
+    <clipPath id="clip_478_34">
+      <rect x="492.4" y="320.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.530s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="328.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_34)">                           :ss*-.      -*c####c*-      .-+ss-                           </text>
+    <clipPath id="clip_478_35">
+      <rect x="492.4" y="328.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.575s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="336.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_35)">                          `-`           *cs##sc*.          `-:                          </text>
+    <clipPath id="clip_478_36">
+      <rect x="492.4" y="336.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.620s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="344.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_36)">                                        -cc##sc=                                        </text>
+    <clipPath id="clip_478_37">
+      <rect x="492.4" y="344.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.665s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="352.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_37)">                                        .*c##c*.                                        </text>
+    <clipPath id="clip_478_38">
+      <rect x="492.4" y="352.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.710s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="360.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_38)">                                         -cssc=                                         </text>
+    <clipPath id="clip_478_39">
+      <rect x="492.4" y="360.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.755s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="368.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_39)">                                         .*cc*.                                         </text>
+    <clipPath id="clip_478_40">
+      <rect x="492.4" y="368.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.800s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="376.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_40)">                                          =cc=                                          </text>
+    <clipPath id="clip_478_41">
+      <rect x="492.4" y="376.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.845s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="384.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_41)">                                          .**`                                          </text>
+    <clipPath id="clip_478_42">
+      <rect x="492.4" y="384.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.890s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="392.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_42)">                                           =+                                           </text>
+    <clipPath id="clip_478_43">
+      <rect x="492.4" y="392.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.935s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="400.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_43)">                                           ``                                           </text>
+    <clipPath id="clip_478_44">
+      <rect x="492.4" y="400.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="1.980s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="408.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_44)">                                                                                        </text>
+    <clipPath id="clip_478_45">
+      <rect x="492.4" y="408.0" width="0" height="10.0">
+        <animate attributeName="width" from="0" to="422.4"
+                 begin="2.025s" dur="0.500s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+    <text x="492.4" y="416.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="8.0" fill="#c9d1d9" xml:space="preserve"
+          clip-path="url(#clip_478_45)">                                                                                        </text><line x1="478.4" y1="430.0" x2="928.8" y2="430.0" stroke="#30363d"/>
+    <text x="492.4" y="452.0" font-family="ui-monospace, Menlo, Consolas, monospace"
+          font-size="13" fill="#7d8590">loki@github:~$ status <tspan fill="#e6edf3" font-weight="600">shipping 🚀</tspan></text>
+    <rect x="749.8" y="436.0" width="7" height="14" fill="#e6edf3">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
     </rect></g>
 </svg>
